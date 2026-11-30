@@ -4,31 +4,113 @@
       "id": "mp_001",
       "title": "7-day balanced",
       "goal": "maintain",
-      "calories": 2000
+      "calories": 2000,
+      "image": "/static/images/meal-plans/balanced.jpg"
     },
     {
       "id": "mp_002",
       "title": "High-protein cut",
       "goal": "lose",
-      "calories": 1800
+      "calories": 1800,
+      "image": "/static/images/meal-plans/high-protein.jpg"
     },
     {
       "id": "mp_003",
       "title": "Lean bulk",
       "goal": "gain",
-      "calories": 2800
+      "calories": 2800,
+      "image": "/static/images/meal-plans/lean-bulk.jpg"
     },
     {
       "id": "mp_004",
       "title": "Mediterranean classic",
       "goal": "maintain",
-      "calories": 2200
+      "calories": 2200,
+      "image": "/static/images/meal-plans/mediterranian.jpg"
     },
     {
       "id": "mp_005",
       "title": "Light vegetarian",
       "goal": "lose",
-      "calories": 1600
+      "calories": 1600,
+      "image": "/static/images/meal-plans/vegetarian.jpg"
+    }
+  ],
+  "diets": [
+    {
+      "id": "diet_001",
+      "title": "Balanced"
+    },
+    {
+      "id": "diet_002",
+      "title": "High-protein"
+    },
+    {
+      "id": "diet_003",
+      "title": "Vegetarian"
+    },
+    {
+      "id": "diet_004",
+      "title": "Vegan"
+    },
+    {
+      "id": "diet_005",
+      "title": "Low-carb"
+    },
+    {
+      "id": "diet_006",
+      "title": "Mediterranean"
+    },
+    {
+      "id": "diet_007",
+      "title": "Zone"
+    }
+  ],
+  "fitnessPrograms": [
+    {
+      "id": "fp_001",
+      "title": "Full body",
+      "level": "beginner",
+      "durationWeeks": 4,
+      "daysPerWeek": 3,
+      "sessionMinutes": 40,
+      "equipment": "none"
+    },
+    {
+      "id": "fp_002",
+      "title": "Home HIIT",
+      "level": "intermediate",
+      "durationWeeks": 4,
+      "daysPerWeek": 4,
+      "sessionMinutes": 20,
+      "equipment": "none"
+    },
+    {
+      "id": "fp_003",
+      "title": "Strength basics",
+      "level": "beginner",
+      "durationWeeks": 6,
+      "daysPerWeek": 3,
+      "sessionMinutes": 45,
+      "equipment": "dumbbells"
+    },
+    {
+      "id": "fp_004",
+      "title": "Core and mobility",
+      "level": "beginner",
+      "durationWeeks": 3,
+      "daysPerWeek": 5,
+      "sessionMinutes": 15,
+      "equipment": "none"
+    },
+    {
+      "id": "fp_005",
+      "title": "Push pull legs",
+      "level": "advanced",
+      "durationWeeks": 8,
+      "daysPerWeek": 6,
+      "sessionMinutes": 60,
+      "equipment": "gym"
     }
   ]
 }

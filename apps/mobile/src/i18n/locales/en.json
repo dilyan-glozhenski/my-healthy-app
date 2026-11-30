@@ -2,8 +2,19 @@
     "screens": {
         "home": {
             "welcomeMessage": "Your meals, plan and workouts in one place.",
-            "welcomeDescription": "GTrack calories, follow a diet plan that fits you, and train with a coach that adapts to your progress.",
-            "getStartedButton": "Get Started"
+            "welcomeDescription": "Get your daily calorie count, follow a diet plan that fits you, and train with a coach that adapts to your progress.",
+            "getStartedButton": "Get Started",
+            "teaserTitle": "Ready in about two minutes",
+            "teaserDescription": "Answer a few questions about your lifestyle and goals, and we’ll create a personalized plan for you.",
+            "teaserButton": "Create my plan"
+        },
+        "auth": {
+            "title": "Welcome back",
+            "description": "Log in to continue, or create an account to get started.",
+            "login": "Log in",
+            "register": "Create account",
+            "back": "Back to welcome",
+            "error": "Authentication could not be completed. Please try again."
         }
     }
 }

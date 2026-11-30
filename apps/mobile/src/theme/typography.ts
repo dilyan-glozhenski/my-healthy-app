@@ -94,6 +94,14 @@ export const textStyles = {
     fontFamily: fontFamilies.body,
     fontSize: fontSizes.xs,
   },
+  teaserTitle: {
+    fontFamily: fontFamilies.headingSemibold,
+    fontSize: fontSizes['2xl'],
+  },
+  teaserDescription: {
+    fontFamily: fontFamilies.body,
+    fontSize: fontSizes.md,
+  },
 } as const;
 
 export type TextStyleName = keyof typeof textStyles;

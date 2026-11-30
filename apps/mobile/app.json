@@ -1,16 +1,19 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "My Healthy App",
+    "slug": "my-healthy-app",
     "version": "1.0.0",
-    "scheme": "my-healthy-app",
+    "scheme": "myhealthyapp",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.glozhenski.myhealthyapp",
+      "infoPlist": {}
     },
     "android": {
+      "package": "com.glozhenski.myhealthyapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -26,6 +29,16 @@
       "expo-router",
       "expo-status-bar",
       "expo-localization"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "8d8c5826-a22a-4512-81a2-5b20b95fe180"
+      }
+    }
   }
 }
